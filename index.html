@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kunal | Creative Developer</title>
+    <meta name="description"
+        content="Portfolio of Kunal, a creative developer specializing in building digital experiences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header>
+        <nav>
+            <a href="#hero" class="logo">Kunal.</a>
+            <div class="nav-links">
+                <a href="#work">Work</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Hello, I'm Kunal Biradar. <br>
+                        <span
+                            style="font-size: 0.5em; color: var(--secondary-text); display: block; margin-top: 1rem;">Computer
+                            Engineering Student from PCCOE Pune.</span>
+                    </h1>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Using GitHub avatar directly -->
+                    <img src="images/me photo.jpeg" alt="Kunal Profile Photo" class="hero-profile-img">
+                </div>
+
+                <div class="scroll-indicator">
+                    <span>Scroll</span>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text hover-trigger">
+                        <h2 class="section-title">About Me</h2>
+                        <p>
+                            I am a passionate developer with a keen eye for design. I bridge the gap between engineering
+                            and creativity, building products that not only work flawlessly but also look stunning.
+                        </p>
+                        <p>
+                            With a background in computer science and a love for art, I enjoy tackling complex problems
+                            with innovative solutions.
+                        </p>
+                    </div>
+                    <div class="skills-list">
+                        <h3>Tech Stack</h3>
+                        <ul>
+                            <li>SQL - Database Management</li>
+                            <li>Python & Data Science</li>
+                            <li>Machine Learning / AI</li>
+                            <li>PowerBI & Visualization</li>
+                            <li>C++ & DSA</li>
+                            <li>HTML5, CSS3 </li>
+                            <li>Python Flask Development</li>
+                            <li>Git & GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="experience">
+            <div class="container">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="experience-list">
+                    <!-- New Experience: Treasurer -->
+                    <div class="experience-item hover-trigger">
+                        <span class="exp-year">Sep 2025 - Present</span>
+                        <div class="exp-details">
+                            <h3>Treasurer</h3>
+                            <h4>LFDT India Student Society - PCCoE Chapter</h4>
+                            <p>Contribute to strategic planning and operational decisions as a core executive committee
+                                member. Manage organizational finances including budgeting, expense tracking, and fund
+                                allocation
+                                for events and initiatives.
+                                Maintain transparent financial records and reports to ensure accountability and
+                                compliance with organizational policies.
+                                Coordinate with leadership teams and event committees to plan budgets and optimize
+                                resource utilization.</p>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 1 -->
+                    <div class="experience-item hover-trigger">
+                        <span class="exp-year">Jun 2025 - July 2025</span>
+                        <div class="exp-details">
+                            <h3>Research Intern</h3>
+                            <h4>Pimpri Chnichwad College of Engineering, Pune</h4>
+                            <p>Developing deep learning models for automated diabetic retinopathy detection from retinal
+                                fundus images using CNN architectures and multimodal learning.
+                                Implementing image–metadata fusion techniques (late fusion with Logistic Regression) to
+                                improve classification accuracy.
+                                Applying preprocessing, augmentation, and class imbalance handling (SMOTE) to enhance
+                                model generalization.
+                                Training and evaluating models using TensorFlow/Keras with performance metrics including
+                                accuracy, sensitivity, specificity, and F1-score.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="experience-item hover-trigger">
+                        <span class="exp-year">Aug 2023 - Jan 2024</span>
+                        <div class="exp-details">
+                            <h3>Software Engineer Intern</h3>
+                            <h4>Team Ambush India </h4>
+                            <p>Contributed to the design and development of “Krushirath,” an Arduino-based autonomous
+                                sowing mechanism for precision agriculture.
+                                Assisted in mechanical design and prototype fabrication to ensure efficient seed
+                                dispensing and field mobility.
+                                Collaborated with a multidisciplinary team to optimize system performance and
+                                reliability for real-world farming conditions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work">
+            <div class="container">
+                <h2 class="section-title">Selected Work</h2>
+                <div class="project-grid">
+                    <!-- Project 1: Final Year Project -->
+                    <article class="project-card hover-trigger"
+                        onclick="window.open('https://github.com/Kunal171205/IndusTech---An-Industrial-Ecosystem', '_blank')"
+                        data-cursor-text="View">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background-color: #2a2a2a;">
+                                <img src="images/OIP.webp" alt="IndusTech">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>IndusTech - An Industrial Ecosystem</h3>
+                            <p>Major Capstone Project</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Ride-Sharing System -->
+                    <article class="project-card hover-trigger"
+                        onclick="window.open('https://github.com/Kunal171205/Ride-Sharing-OOP-Mini-Project', '_blank')"
+                        data-cursor-text="View">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background-color: #333;">
+                                <img src="images/top-ridesharing-apps.png" alt="Ride Sharing System">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Ride-Sharing System</h3>
+                            <p>OOP Architecture in Python</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Street Market Analysis -->
+                    <article class="project-card hover-trigger"
+                        onclick="window.open('https://github.com/Kunal171205/Street-Market-Analysis-using-PowerBI', '_blank')"
+                        data-cursor-text="View">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background-color: #1f1f1f;">
+                                <img src="images/OIP (1).webp" alt="Street Market Analysis Dashboard">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Street Market Analysis</h3>
+                            <p>PowerBI Data Visualization</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Email Classifier -->
+                    <article class="project-card hover-trigger"
+                        onclick="window.open('https://github.com/Kunal171205/email-classifier', '_blank')"
+                        data-cursor-text="View">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background-color: #252525;">
+                                <img src="images/OIP (2).webp" alt="Email Classification Model">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Email Classifier</h3>
+                            <p>Machine Learning</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Handy Character Recognition -->
+                    <article class="project-card hover-trigger"
+                        onclick="window.open('https://github.com/Kunal171205/CodeAlpha_Handwritten-character-recognition', '_blank')"
+                        data-cursor-text="View">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background-color: #2a2a2a;">
+                                <img src="images/handwriting-recognition-biometric-identification_8071-62540.avif"
+                                    alt="Handwritten Character Recognition">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Handwritten Recognition</h3>
+                            <p>Deep Learning / OCR</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: Bank Marketing Campaign -->
+                    <article class="project-card hover-trigger"
+                        onclick="window.open('https://github.com/Kunal171205/Bank-Marketing-Campign', '_blank')"
+                        data-cursor-text="View">
+                        <div class="project-image">
+                            <div class="placeholder-img" style="background-color: #333;">
+                                <img src="images/OIP (3).webp" alt="Bank Marketing Analysis">
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Bank Marketing Campaign</h3>
+                            <p>Machine Learning</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container hover-trigger">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="contact-text">
+                    Interested in working together? <br>
+                    Drop me a line or check out my code.
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:contact@example.com" class="btn-link" data-cursor-text="Email">Email Me</a>
+                    <a href="https://github.com/Kunal171205" target="_blank" class="btn-link"
+                        data-cursor-text="GitHub">GitHub</a>
+                    <a href="#" target="_blank" class="btn-link" data-cursor-text="LinkedIn">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Kunal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
